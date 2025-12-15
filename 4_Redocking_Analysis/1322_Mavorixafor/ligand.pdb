@@ -1,0 +1,136 @@
+REMARK YASARA *************************************************************
+REMARK YASARA *                                                           *
+REMARK YASARA *                     Y  A  S  A  R  A                      *
+REMARK YASARA *                                                           *
+REMARK YASARA *   Yet Another Scientific Artificial Reality Application   *
+REMARK YASARA *                                                           *
+REMARK YASARA *       MOLECULE STRUCTURE FILE, PDB FORMAT VERSION 3       *
+REMARK YASARA * Note that this PDB format variant was introduced in 2007  *
+REMARK YASARA *    and is likely to cause problems with older software.   *
+REMARK YASARA *                                                           *
+REMARK YASARA * Just use YASARA every day to make your questions go away! *
+REMARK YASARA *                                                           *
+REMARK YASARA *                      www.YASARA.org                       *
+REMARK YASARA *                                                           *
+REMARK YASARA *************************************************************
+REMARK YASARA
+REMARK YASARA Version:           25.1.13.W.64
+REMARK YASARA Written on:        Mon Nov 24 16:09:24 2025
+REMARK YASARA Number of models:  1
+REMARK YASARA Number of atoms:   55
+REMARK YASARA Please address questions or suggestions to: Eliza@yasara.org
+REMARK YASARA
+REMARK   4 0UNK COMPLIES WITH FORMAT V. 3.0, 1-DEC-2006
+REMARK   2 RESOLUTION. 3.30 ANGSTROMS.
+CRYST1   49.084  142.101  157.491  90.00  90.00  90.00 P 21 21 21    0
+HETATM    1  N   UNL     1       1.055  10.133   2.038  1.00  0.00           N
+HETATM    2  H   UNL     1       1.959  10.009   2.530  1.00  0.00           H
+HETATM    3  N1  UNL     1       1.906   7.733   3.599  1.00  0.00           N
+HETATM    4  C   UNL     1       0.638   7.806   3.121  1.00  0.00           C
+HETATM    5  C1  UNL     1       2.478   6.561   3.937  1.00  0.00           C
+HETATM    6  H1  UNL     1       3.500   6.542   4.314  1.00  0.00           H
+HETATM    7  C2  UNL     1      -0.138   6.625   3.016  1.00  0.00           C
+HETATM    8  C3  UNL     1       0.056   9.202   2.769  1.00  0.00           C
+HETATM    9  H3  UNL     1      -0.124   9.679   3.734  1.00  0.00           H
+HETATM   10  C4  UNL     1       1.759   5.362   3.815  1.00  0.00           C
+HETATM   11  H4  UNL     1       2.229   4.421   4.082  1.00  0.00           H
+HETATM   12  C5  UNL     1       0.437   5.389   3.354  1.00  0.00           C
+HETATM   13  H5  UNL     1      -0.136   4.470   3.268  1.00  0.00           H
+HETATM   14  C6  UNL     1      -1.594   6.664   2.559  1.00  0.00           C
+HETATM   15  H62 UNL     1      -1.652   6.375   1.501  1.00  0.00           H
+HETATM   16  H63 UNL     1      -2.184   5.929   3.120  1.00  0.00           H
+HETATM   17  C7  UNL     1      -1.332   9.122   2.079  1.00  0.00           C
+HETATM   18  H72 UNL     1      -1.820  10.103   2.125  1.00  0.00           H
+HETATM   19  H73 UNL     1      -1.225   8.866   1.019  1.00  0.00           H
+HETATM   20  C8  UNL     1      -2.222   8.060   2.741  1.00  0.00           C
+HETATM   21  H82 UNL     1      -3.223   8.088   2.295  1.00  0.00           H
+HETATM   22  H83 UNL     1      -2.335   8.282   3.810  1.00  0.00           H
+HETATM   23  C9  UNL     1       1.244   9.704   0.560  1.00  0.00           C
+HETATM   24  H92 UNL     1       0.270   9.732   0.069  1.00  0.00           H
+HETATM   25  H93 UNL     1       1.579   8.664   0.549  1.00  0.00           H
+HETATM   26  C10 UNL     1       2.196  10.535  -0.264  1.00  0.00           C
+HETATM   27  N2  UNL     1       1.935  11.073  -1.448  1.00  0.00           N
+HETATM   28  N3  UNL     1       3.446  10.940   0.146  1.00  0.00           N
+HETATM   29  C11 UNL     1       2.974  11.863  -1.818  1.00  0.00           C
+HETATM   30  C12 UNL     1       3.947  11.784  -0.817  1.00  0.00           C
+HETATM   31  C13 UNL     1       3.184  12.686  -2.934  1.00  0.00           C
+HETATM   32  H13 UNL     1       2.419  12.758  -3.700  1.00  0.00           H
+HETATM   33  C14 UNL     1       5.141  12.514  -0.920  1.00  0.00           C
+HETATM   34  H14 UNL     1       5.887  12.454  -0.133  1.00  0.00           H
+HETATM   35  C15 UNL     1       4.372  13.432  -3.041  1.00  0.00           C
+HETATM   36  H15 UNL     1       4.531  14.082  -3.896  1.00  0.00           H
+HETATM   37  C16 UNL     1       5.351  13.344  -2.035  1.00  0.00           C
+HETATM   38  H16 UNL     1       6.264  13.929  -2.114  1.00  0.00           H
+HETATM   39  HN3 UNL     1       3.881  10.669   1.016  1.00  0.00           H
+HETATM   40  C17 UNL     1       0.648  11.598   2.121  1.00  0.00           C
+HETATM   41 H172 UNL     1      -0.348  11.712   1.687  1.00  0.00           H
+HETATM   42 H173 UNL     1       1.356  12.169   1.515  1.00  0.00           H
+HETATM   43  C18 UNL     1       0.669  12.148   3.553  1.00  0.00           C
+HETATM   44 H182 UNL     1      -0.197  11.764   4.104  1.00  0.00           H
+HETATM   45 H183 UNL     1       1.564  11.777   4.066  1.00  0.00           H
+HETATM   46  C19 UNL     1       0.673  13.688   3.583  1.00  0.00           C
+HETATM   47 H192 UNL     1       1.598  14.064   3.129  1.00  0.00           H
+HETATM   48 H193 UNL     1      -0.167  14.080   2.997  1.00  0.00           H
+HETATM   49  C20 UNL     1       0.581  14.195   5.028  1.00  0.00           C
+HETATM   50 H202 UNL     1      -0.352  13.840   5.475  1.00  0.00           H
+HETATM   51 H203 UNL     1       1.415  13.778   5.601  1.00  0.00           H
+HETATM   52  N4  UNL     1       0.629  15.710   5.155  1.00  0.00           N
+HETATM   53 HN41 UNL     1      -0.096  16.178   4.586  1.00  0.00           H
+HETATM   54 HN42 UNL     1       1.545  16.089   4.854  1.00  0.00           H
+HETATM   55 HN43 UNL     1       0.492  16.002   6.134  1.00  0.00           H
+CONECT    1    2    8   23   40                              
+CONECT    2    1                                             
+CONECT    3    4    5                                        
+CONECT    4    3    7    8                                   
+CONECT    5    3    6   10                                   
+CONECT    6    5                                             
+CONECT    7    4   12   14                                   
+CONECT    8    1    4    9   17                              
+CONECT    9    8                                             
+CONECT   10    5   11   12                                   
+CONECT   11   10                                             
+CONECT   12    7   10   13                                   
+CONECT   13   12                                             
+CONECT   14    7   15   16   20                              
+CONECT   15   14                                             
+CONECT   16   14                                             
+CONECT   17    8   18   19   20                              
+CONECT   18   17                                             
+CONECT   19   17                                             
+CONECT   20   14   17   21   22                              
+CONECT   21   20                                             
+CONECT   22   20                                             
+CONECT   23    1   24   25   26                              
+CONECT   24   23                                             
+CONECT   25   23                                             
+CONECT   26   23   27   28                                   
+CONECT   27   26   29                                        
+CONECT   28   26   30   39                                   
+CONECT   29   27   30   31                                   
+CONECT   30   28   29   33                                   
+CONECT   31   29   32   35                                   
+CONECT   32   31                                             
+CONECT   33   30   34   37                                   
+CONECT   34   33                                             
+CONECT   35   31   36   37                                   
+CONECT   36   35                                             
+CONECT   37   33   35   38                                   
+CONECT   38   37                                             
+CONECT   39   28                                             
+CONECT   40    1   41   42   43                              
+CONECT   41   40                                             
+CONECT   42   40                                             
+CONECT   43   40   44   45   46                              
+CONECT   44   43                                             
+CONECT   45   43                                             
+CONECT   46   43   47   48   49                              
+CONECT   47   46                                             
+CONECT   48   46                                             
+CONECT   49   46   50   51   52                              
+CONECT   50   49                                             
+CONECT   51   49                                             
+CONECT   52   49   53   54   55                              
+CONECT   53   52                                             
+CONECT   54   52                                             
+CONECT   55   52                                             
+END

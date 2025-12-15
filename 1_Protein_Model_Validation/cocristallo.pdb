@@ -1,0 +1,183 @@
+REMARK YASARA *************************************************************
+REMARK YASARA *                                                           *
+REMARK YASARA *                     Y  A  S  A  R  A                      *
+REMARK YASARA *                                                           *
+REMARK YASARA *   Yet Another Scientific Artificial Reality Application   *
+REMARK YASARA *                                                           *
+REMARK YASARA *       MOLECULE STRUCTURE FILE, PDB FORMAT VERSION 3       *
+REMARK YASARA * Note that this PDB format variant was introduced in 2007  *
+REMARK YASARA *    and is likely to cause problems with older software.   *
+REMARK YASARA *                                                           *
+REMARK YASARA * Just use YASARA every day to make your questions go away! *
+REMARK YASARA *                                                           *
+REMARK YASARA *                      www.YASARA.org                       *
+REMARK YASARA *                                                           *
+REMARK YASARA *************************************************************
+REMARK YASARA
+REMARK YASARA Version:           25.1.13.W.64
+REMARK YASARA Written on:        Wed Oct 15 16:30:02 2025
+REMARK YASARA Number of models:  1
+REMARK YASARA Number of atoms:   77
+REMARK YASARA Please address questions or suggestions to: Eliza@yasara.org
+REMARK YASARA
+REMARK   4 0UNK COMPLIES WITH FORMAT V. 3.0, 1-DEC-2006
+REMARK   2 RESOLUTION. 3.30 ANGSTROMS.
+COMPND    MOL_ID: 1;
+COMPND   2 MOLECULE: ;
+COMPND   3 CHAIN: ;
+CRYST1   49.084  142.101  157.491  90.00  90.00  90.00 P 21 21 21    0
+HETATM    1  CBI OWY A1201       2.085 -40.513 -54.939  1.00120.28           C
+HETATM    2 HBI1 OWY A1201       3.178 -40.519 -54.836  1.00120.28           H
+HETATM    3 HBI2 OWY A1201       1.833 -40.051 -55.899  1.00120.28           H
+HETATM    4 HBI3 OWY A1201       1.735 -41.552 -54.962  1.00120.28           H
+HETATM    5  CBG OWY A1201       1.436 -39.728 -53.783  1.00119.37           C
+HETATM    6 HBG2 OWY A1201       1.790 -38.689 -53.807  1.00119.37           H
+HETATM    7 HBG3 OWY A1201       0.349 -39.700 -53.930  1.00119.37           H
+HETATM    8  NBF OWY A1201       1.745 -40.338 -52.469  1.00122.08           N
+HETATM    9  CBH OWY A1201       0.887 -41.484 -52.089  1.00129.41           C
+HETATM   10 HBH2 OWY A1201       0.711 -42.109 -52.975  1.00129.41           H
+HETATM   11 HBH3 OWY A1201       1.399 -42.117 -51.354  1.00129.41           H
+HETATM   12  CBJ OWY A1201      -0.479 -41.033 -51.533  1.00126.24           C
+HETATM   13 HBJ1 OWY A1201      -1.105 -41.902 -51.305  1.00126.24           H
+HETATM   14 HBJ2 OWY A1201      -1.019 -40.419 -52.263  1.00126.24           H
+HETATM   15 HBJ3 OWY A1201      -0.366 -40.447 -50.614  1.00126.24           H
+HETATM   16  CBD OWY A1201       2.828 -39.873 -51.715  1.00120.20           C
+HETATM   17  OBE OWY A1201       3.518 -38.946 -52.096  1.00132.74           O
+HETATM   18  CAZ OWY A1201       3.149 -40.579 -50.424  1.00113.82           C
+HETATM   19  CBA OWY A1201       4.356 -41.295 -50.311  1.00122.27           C
+HETATM   20  HBA OWY A1201       5.035 -41.347 -51.158  1.00122.27           H
+HETATM   21  CBB OWY A1201       4.705 -41.913 -49.098  1.00121.09           C
+HETATM   22  HBB OWY A1201       5.654 -42.433 -49.005  1.00121.09           H
+HETATM   23  CAY OWY A1201       2.303 -40.471 -49.304  1.00108.16           C
+HETATM   24  HAY OWY A1201       1.399 -39.873 -49.358  1.00108.16           H
+HETATM   25  CAX OWY A1201       2.652 -41.094 -48.095  1.00105.27           C
+HETATM   26  HAX OWY A1201       2.020 -40.988 -47.221  1.00105.27           H
+HETATM   27  CAR OWY A1201       3.849 -41.819 -47.990  1.00112.16           C
+HETATM   28  CAP OWY A1201       4.284 -42.385 -46.647  1.00111.32           C
+HETATM   29  HAP OWY A1201       5.275 -42.829 -46.762  1.00111.32           H
+HETATM   30  CAQ OWY A1201       3.308 -43.459 -46.182  1.00108.40           C
+HETATM   31  CAS OWY A1201       3.393 -44.751 -46.727  1.00104.08           C
+HETATM   32  HAS OWY A1201       4.143 -44.964 -47.483  1.00104.08           H
+HETATM   33  CAT OWY A1201       2.510 -45.756 -46.301  1.00106.64           C
+HETATM   34  OBC OWY A1201       2.578 -46.996 -46.861  1.00 99.24           O
+HETATM   35  HBC OWY A1201       2.036 -47.604 -46.328  1.00 99.24           H
+HETATM   36  CAU OWY A1201       1.550 -45.479 -45.312  1.00113.70           C
+HETATM   37  HAU OWY A1201       0.866 -46.251 -44.972  1.00113.70           H
+HETATM   38  CAV OWY A1201       1.457 -44.187 -44.772  1.00114.73           C
+HETATM   39  HAV OWY A1201       0.714 -43.957 -44.014  1.00114.73           H
+HETATM   40  CAW OWY A1201       2.326 -43.180 -45.209  1.00113.31           C
+HETATM   41  HAW OWY A1201       2.243 -42.186 -44.780  1.00113.31           H
+HETATM   42  NAK OWY A1201       4.429 -41.281 -45.627  1.00107.64           N
+HETATM   43  HAK OWY A1201       3.506 -40.918 -45.365  1.00107.64           H
+HETATM   44  CAJ OWY A1201       5.135 -41.718 -44.329  1.00114.56           C
+HETATM   45  HAJ OWY A1201       4.537 -42.516 -43.882  1.00114.56           H
+HETATM   46  CAI OWY A1201       5.189 -40.549 -43.306  1.00120.73           C
+HETATM   47 HAI2 OWY A1201       4.169 -40.289 -43.021  1.00120.73           H
+HETATM   48 HAI3 OWY A1201       5.724 -40.870 -42.410  1.00120.73           H
+HETATM   49  CAO OWY A1201       6.559 -42.277 -44.537  1.00121.00           C
+HETATM   50 HAO1 OWY A1201       7.010 -42.549 -43.575  1.00121.00           H
+HETATM   51 HAO2 OWY A1201       7.213 -41.537 -45.009  1.00121.00           H
+HETATM   52 HAO3 OWY A1201       6.537 -43.174 -45.163  1.00121.00           H
+HETATM   53  CAL OWY A1201       5.201 -40.063 -46.170  1.00105.52           C
+HETATM   54 HAL2 OWY A1201       6.232 -40.362 -46.363  1.00105.52           H
+HETATM   55 HAL3 OWY A1201       4.747 -39.744 -47.110  1.00105.52           H
+HETATM   56  CAM OWY A1201       5.197 -38.882 -45.172  1.00116.89           C
+HETATM   57  HAM OWY A1201       5.787 -38.073 -45.611  1.00116.89           H
+HETATM   58  CAN OWY A1201       3.745 -38.383 -45.001  1.00125.79           C
+HETATM   59 HAN1 OWY A1201       3.277 -38.224 -45.979  1.00125.79           H
+HETATM   60 HAN2 OWY A1201       3.716 -37.438 -44.447  1.00125.79           H
+HETATM   61 HAN3 OWY A1201       3.143 -39.117 -44.456  1.00125.79           H
+HETATM   62  NAH OWY A1201       5.864 -39.271 -43.850  1.00124.52           N
+HETATM   63  HAH OWY A1201       6.843 -39.521 -44.059  1.00124.52           H
+HETATM   64  CAG OWY A1201       5.798 -38.144 -42.846  1.00126.41           C
+HETATM   65 HAG2 OWY A1201       6.258 -37.264 -43.298  1.00126.41           H
+HETATM   66 HAG3 OWY A1201       4.744 -37.917 -42.672  1.00126.41           H
+HETATM   67  CAB OWY A1201       6.473 -38.477 -41.538  1.00115.98           C
+HETATM   68  CAA OWY A1201       5.822 -38.149 -40.346  1.00108.62           C
+HETATM   69  HAA OWY A1201       4.850 -37.675 -40.384  1.00108.62           H
+HETATM   70  CAF OWY A1201       6.410 -38.456 -39.114  1.00105.17           C
+HETATM   71  HAF OWY A1201       5.887 -38.206 -38.199  1.00105.17           H
+HETATM   72  CAE OWY A1201       7.655 -39.100 -39.073  1.00103.31           C
+HETATM   73  HAE OWY A1201       8.112 -39.347 -38.118  1.00103.31           H
+HETATM   74  CAD OWY A1201       8.310 -39.427 -40.271  1.00108.91           C
+HETATM   75  HAD OWY A1201       9.271 -39.927 -40.245  1.00108.91           H
+HETATM   76  CAC OWY A1201       7.717 -39.123 -41.506  1.00112.04           C
+HETATM   77  HAC OWY A1201       8.208 -39.402 -42.433  1.00112.04           H
+CONECT    1    2    3    4    5                              
+CONECT    2    1                                             
+CONECT    3    1                                             
+CONECT    4    1                                             
+CONECT    5    1    6    7    8                              
+CONECT    6    5                                             
+CONECT    7    5                                             
+CONECT    8    5    9   16                                   
+CONECT    9    8   10   11   12                              
+CONECT   10    9                                             
+CONECT   11    9                                             
+CONECT   12    9   13   14   15                              
+CONECT   13   12                                             
+CONECT   14   12                                             
+CONECT   15   12                                             
+CONECT   16    8   17   18                                   
+CONECT   17   16                                             
+CONECT   18   16   19   23                                   
+CONECT   19   18   20   21                                   
+CONECT   20   19                                             
+CONECT   21   19   22   27                                   
+CONECT   22   21                                             
+CONECT   23   18   24   25                                   
+CONECT   24   23                                             
+CONECT   25   23   26   27                                   
+CONECT   26   25                                             
+CONECT   27   21   25   28                                   
+CONECT   28   27   29   30   42                              
+CONECT   29   28                                             
+CONECT   30   28   31   40                                   
+CONECT   31   30   32   33                                   
+CONECT   32   31                                             
+CONECT   33   31   34   36                                   
+CONECT   34   33   35                                        
+CONECT   35   34                                             
+CONECT   36   33   37   38                                   
+CONECT   37   36                                             
+CONECT   38   36   39   40                                   
+CONECT   39   38                                             
+CONECT   40   30   38   41                                   
+CONECT   41   40                                             
+CONECT   42   28   43   44   53                              
+CONECT   43   42                                             
+CONECT   44   42   45   46   49                              
+CONECT   45   44                                             
+CONECT   46   44   47   48   62                              
+CONECT   47   46                                             
+CONECT   48   46                                             
+CONECT   49   44   50   51   52                              
+CONECT   50   49                                             
+CONECT   51   49                                             
+CONECT   52   49                                             
+CONECT   53   42   54   55   56                              
+CONECT   54   53                                             
+CONECT   55   53                                             
+CONECT   56   53   57   58   62                              
+CONECT   57   56                                             
+CONECT   58   56   59   60   61                              
+CONECT   59   58                                             
+CONECT   60   58                                             
+CONECT   61   58                                             
+CONECT   62   46   56   63   64                              
+CONECT   63   62                                             
+CONECT   64   62   65   66   67                              
+CONECT   65   64                                             
+CONECT   66   64                                             
+CONECT   67   64   68   76                                   
+CONECT   68   67   69   70                                   
+CONECT   69   68                                             
+CONECT   70   68   71   72                                   
+CONECT   71   70                                             
+CONECT   72   70   73   74                                   
+CONECT   73   72                                             
+CONECT   74   72   75   76                                   
+CONECT   75   74                                             
+CONECT   76   67   74   77                                   
+CONECT   77   76                                             
+END
