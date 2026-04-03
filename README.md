@@ -1,4 +1,4 @@
-# Structure-Based Virtual Screening of FDA-Approved Drugs Identifies Putative δ-Opioid Receptor Agonists: Docking Validation and Molecular Dynamics Analysis
+# Structure-Guided Repurposing of Approved Drugs Identifies Aprepitant and Mavorixafor as Putative δ-Opioid Receptor Agonist Candidates
 Rocco Buccheri, Carlo Reale, Alessandro Coco, Carmela Parenti, Lorella Pasquinucci, Antonio Rescifina\
 ¹*Department of Drug and Health Sciences, University of Catania, Viale A. Doria 6, 95125 Catania, Italy*
 
@@ -16,6 +16,6 @@ rocco.buccheri@unict.it
 
 ## Citation
 If you find this article useful in your own research please cite:\
-**Structure-Based Virtual Screening of FDA-Approved Drugs Identifies Putative δ-Opioid Receptor Agonists: Docking Validation and Molecular Dynamics Analysis**\
+**Structure-Guided Repurposing of Approved Drugs Identifies Aprepitant and Mavorixafor as Putative δ-Opioid Receptor Agonist Candidates**\
 Rocco Buccheri, Carlo Reale, Alessandro Coco, Carmela Parenti, Lorella Pasquinucci, Antonio Rescifina.\
 [doi will be applied here]
