@@ -18,4 +18,4 @@ rocco.buccheri@unict.it
 If you find this article useful in your own research please cite:\
 **Structure-Guided Repurposing of Approved Drugs Identifies Aprepitant and Mavorixafor as Putative δ-Opioid Receptor Agonist Candidates**\
 Rocco Buccheri, Carlo Reale, Alessandro Coco, Carmela Parenti, Lorella Pasquinucci, Antonio Rescifina.\
-[doi will be applied here]
+https://doi.org/10.3390/ijms27093823
